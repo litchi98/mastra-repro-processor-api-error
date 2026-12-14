@@ -1,0 +1,12 @@
+{
+  "name": "mastra-repro-processor-api-error",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "@mastra/core": "1.89.0",
+    "zod": "4.4.3"
+  }
+}
